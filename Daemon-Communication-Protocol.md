@@ -25,7 +25,7 @@ Calls a specific endpoint with the provided data.
 ```
 Sends the provided data in response to a specific user.
 
-## Send Data to User
+## Send Data To a User
 ```json
 {
   "endpoint": "send",

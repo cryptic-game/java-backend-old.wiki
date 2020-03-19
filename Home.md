@@ -1,1 +1,1 @@
-Welcome to the java-backend-dev wiki!
+See [Daemon Communication Protocol](https://github.com/cryptic-game/java-backend-dev/wiki/Daemon-Communication-Protocol) for information on how to communicate with the server as a daemon.
